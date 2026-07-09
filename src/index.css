@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-dark: #1e2a3a;
+  --accent-blue: #2196F3;
+  --light-blue: #e3f2fd;
+  --text-dark: #333333;
+  --text-gray: #888888;
+  --border-color: #e0e0e0;
+  --bg-page: #f5f5f5;
+  --red-text: #e53935;
+}
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
